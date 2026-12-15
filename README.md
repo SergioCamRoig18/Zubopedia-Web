@@ -1,6 +1,6 @@
 <div align="center">
-  <a href="https://zubopedia.pages.dev/?lang=en">
-    <img src="https://zubopedia.pages.dev/og-zubopedia-en.png" alt="Zubopedia: Interactive 3D Guide, Maps & Minigames for Zubo (Nintendo DS)" width="760" />
+  <a href="https://zubopedia.com/?lang=en">
+    <img src="https://zubopedia.com/og-zubopedia-en.png" alt="Zubopedia: Interactive 3D Guide, Maps & Minigames for Zubo (Nintendo DS)" width="760" />
   </a>
 
   <h1>Zubopedia</h1>
@@ -9,10 +9,10 @@
   </p>
 
   <p>
-    <a href="https://zubopedia.pages.dev/?lang=en">
-      <img src="https://img.shields.io/badge/Live_Site-zubopedia.pages.dev-159ee8?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Live Site" />
+    <a href="https://zubopedia.com/?lang=en">
+      <img src="https://img.shields.io/badge/Live_Site-zubopedia.com-159ee8?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Live Site" />
     </a>
-    <a href="https://zubopedia.pages.dev/juegos/zubodle?lang=en">
+    <a href="https://zubopedia.com/juegos/zubodle?lang=en">
       <img src="https://img.shields.io/badge/Play-Zubodle_Daily-f57c00?style=for-the-badge" alt="Play Zubodle" />
     </a>
     <img src="https://img.shields.io/badge/Version-1.3.0-e6007e?style=for-the-badge" alt="Version 1.3.0" />
@@ -29,10 +29,10 @@
   </p>
 
   <p>
-    <a href="https://zubopedia.pages.dev/?lang=en">English</a> ·
-    <a href="https://zubopedia.pages.dev/">Español</a> ·
-    <a href="https://zubopedia.pages.dev/?lang=fr">Français</a> ·
-    <a href="https://zubopedia.pages.dev/?lang=de">Deutsch</a>
+    <a href="https://zubopedia.com/?lang=en">English</a> ·
+    <a href="https://zubopedia.com/">Español</a> ·
+    <a href="https://zubopedia.com/?lang=fr">Français</a> ·
+    <a href="https://zubopedia.com/?lang=de">Deutsch</a>
   </p>
 </div>
 
@@ -145,7 +145,7 @@ Because reliable documentation and interactive resources for *Zubo* are scarce a
 
 Found a bug, a missing translation, or a lore/strategy detail to improve? You can:
 - Open an issue right here in [**GitHub Issues**](https://github.com/SergioCamRoig18/Zubopedia-Web/issues).
-- Or reach out by email via the contact address in the footer of [zubopedia.pages.dev](https://zubopedia.pages.dev/?lang=en).
+- Or reach out by email via the contact address in the footer of [zubopedia.com](https://zubopedia.com/?lang=en).
 
 ---
 
